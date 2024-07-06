@@ -1,6 +1,6 @@
 # 🥜 땅콩이들
 
-|<img src="https://avatars.githubusercontent.com/u/63959171?v=4" width="150" height="150"/>|<img src="https://avatars.githubusercontent.com/u/74897720?v=4" width="150" height="150"/>|<img src="https://avatars.githubusercontent.com/u/84304802?v=4" width="150" height="150"/>|<img src="https://avatars.githubusercontent.com/u/44027393?v=4" width="150" height="150"/>|<img src="https://avatars.githubusercontent.com/u/78288539?v=4" width="150" height="150"/>|<img src="https://avatars.githubusercontent.com/u/101033262?v=4" width="150" height="150"/>|<img src="https://avatars.githubusercontent.com/u/111696934?v=4" width="150" height="150"/>|
+|<img src="https://avatars.githubusercontent.com/u/63959171?v=4" width="100" height="100"/>|<img src="https://avatars.githubusercontent.com/u/74897720?v=4" width="100" height="100"/>|<img src="https://avatars.githubusercontent.com/u/84304802?v=4" width="100" height="100"/>|<img src="https://avatars.githubusercontent.com/u/44027393?v=4" width="100" height="100"/>|<img src="https://avatars.githubusercontent.com/u/78288539?v=4" width="100" height="100"/>|<img src="https://avatars.githubusercontent.com/u/101033262?v=4" width="100" height="100"/>|<img src="https://avatars.githubusercontent.com/u/111696934?v=4" width="100" height="100"/>|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |[마루](https://github.com/rbgksqkr)|[썬데이](https://github.com/useon)|[이든](https://github.com/PgmJun)|[커찬](https://github.com/leegwichan)|[타칸](https://github.com/jhon3242)|[프린](https://github.com/GIVEN53)|[포메](https://github.com/novice0840)|
 
