@@ -163,7 +163,7 @@ props가 3개 이하인 경우 모든 속성을 넘겨주고, 그 이상일 경�
 
 ### css 선언 순서 맞추기
 
-- [[https://velog.io/@kingmo/CSS-선언순서-및-규칙](https://velog.io/@kingmo/CSS-%EC%84%A0%EC%96%B8%EC%88%9C%EC%84%9C-%EB%B0%8F-%EA%B7%9C%EC%B9%99)](https://velog.io/@kingmo/CSS-%EC%84%A0%EC%96%B8%EC%88%9C%EC%84%9C-%EB%B0%8F-%EA%B7%9C%EC%B9%99)
+- [https://velog.io/@kingmo/CSS-선언순서-및-규칙](https://velog.io/@kingmo/CSS-%EC%84%A0%EC%96%B8%EC%88%9C%EC%84%9C-%EB%B0%8F-%EA%B7%9C%EC%B9%99)
 
 ### css 크기 단위
 
