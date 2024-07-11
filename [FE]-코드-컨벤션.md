@@ -150,9 +150,10 @@ const exam = <T>() => { return data: T }
 | Item | li태그, 반복되는 요소를 사용할 때 권장한다. |
 
 
-### css 선언 순서 맞추기
+### css 선언 순서 정렬
 
-- [https://velog.io/@kingmo/CSS-선언순서-및-규칙](https://velog.io/@kingmo/CSS-%EC%84%A0%EC%96%B8%EC%88%9C%EC%84%9C-%EB%B0%8F-%EA%B7%9C%EC%B9%99)
+- [CSS 선언순서 및 규칙](https://velog.io/@kingmo/CSS-%EC%84%A0%EC%96%B8%EC%88%9C%EC%84%9C-%EB%B0%8F-%EA%B7%9C%EC%B9%99)
+- [CSS 선언 순서 lint 설정](https://velog.io/@s_sangs/CSS-in-JS-Stylelint-feat.-emotion-styled-components)
 
 ### css 크기 단위
 
