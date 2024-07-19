@@ -20,8 +20,9 @@ hotfix/#{이슈번호} | 긴급 수정 브랜치로 main 과 develop 둘 다 PR�
 
 ## Git 브랜치 합병(merge)
 
-**feat/#{이슈번호} → develop** : `Rebase And Merge` <br>
-**develop → main** : `Squash And Merge`
+
+> **feat/#{이슈번호} → develop** : `Rebase And Merge` <br>
+> **develop → main** : `Squash And Merge`
 
 </aside>
 
