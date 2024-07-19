@@ -32,7 +32,7 @@ hotfix/#{이슈번호} | 긴급 수정 브랜치로 main 과 develop 둘 다 PR�
 - PR에서 conflict났을 때 local에서 develop 브랜치 rebase해서 충돌 해결하고 push
 - **[develop → main]** PR을 merge할 때 **squash and merge**
 
-## Git 커밋 컨벤션
+## Git 커밋 메시지 컨벤션
 
 타입 | 설명
 -- | --
@@ -51,3 +51,7 @@ init | 프로젝트 첫 세팅
 >
 
 <!-- notionvc: ac5af993-de5d-4c4a-bdcf-b3fe0c99a3b1 -->
+
+## 롤백 대응
+
+- revert를 통해 문제되는 커밋을 되돌린다.
