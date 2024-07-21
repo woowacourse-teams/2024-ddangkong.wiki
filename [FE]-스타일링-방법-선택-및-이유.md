@@ -49,7 +49,7 @@ css-in-js 중 보편적인 Emotion과 styled-components 중 **`Emotion`** 선택
 
 1. **다운로드 수가 많음**
     - 사용자가 많을수록 커뮤니티와 생태계가 넓다는 의미이기 때문에, 래퍼런스를 찾거나 다양한 오류들을 해결했을거라고 판단할 수 있음
-    <img width="800" alt="image" src="https://github.com/user-attachments/assets/4a564c13-ccdf-405b-b686-e0dc793afea5">
+      <img width="800" alt="image" src="https://github.com/user-attachments/assets/4a564c13-ccdf-405b-b686-e0dc793afea5">
     
 2. **압축된 크기 기준으로 파일 사이즈가 작음**
     - css prop 만 사용할 경우 `@emotion/react` 만 다운로드받기 때문에 파일 사이즈 측면에서 이점을 얻을 수 있음 (11KB → 7.9KB)
