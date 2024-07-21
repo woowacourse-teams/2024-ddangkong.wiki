@@ -4,4 +4,6 @@
 
 ### FE
 * [[FE] 코드 컨벤션](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BFE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+* [[FE] 스타일링 방법 선택 및 이유](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BFE%5D-%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81-%EB%B0%A9%EB%B2%95-%EC%84%A0%ED%83%9D-%EB%B0%8F-%EC%9D%B4%EC%9C%A0)
+* [[FE] 서비스 타겟 환경 및 브라우저 지원 범위 선정](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BFE%5D-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%83%80%EA%B2%9F-%ED%99%98%EA%B2%BD-%EB%B0%8F-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%EC%A7%80%EC%9B%90-%EB%B2%94%EC%9C%84-%EC%84%A0%EC%A0%95)
 ### BE
