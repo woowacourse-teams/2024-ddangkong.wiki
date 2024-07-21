@@ -16,6 +16,8 @@
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/3960c0a3-40cd-4153-aeaa-53d229147280">
 
+https://gs.statcounter.com/browser-market-share/mobile-tablet/south-korea/#monthly-202306-202406
+
 ### 브라우저 엔진의 종류
 
 - Blink Engine (Chrome, Opera, Samsung Internet, MS Edge, Whale, Brave)
