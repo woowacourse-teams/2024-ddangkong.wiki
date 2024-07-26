@@ -10,4 +10,4 @@
 * [[FE] CI 전략](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BFE%5D-CI-%EC%A0%84%EB%9E%B5)
 
 ### BE
-- [[BE] develop 브랜치 CI/CD](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BBE%5D-develop-%EB%B8%8C%EB%9E%9C%EC%B9%98-CI-CD)
+- [[BE] develop 브랜치 CI, CD](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BBE%5D-develop-%EB%B8%8C%EB%9E%9C%EC%B9%98-CI-CD)
