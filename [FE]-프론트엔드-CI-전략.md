@@ -105,7 +105,7 @@ fi
 
 ### pre-commit
 
-commit이 완료되기 전에 lint-staged로 eslint와 prettier의 규칙에 따라 코드를 수정해주고 lint:styled로 css 스타일링의 순서를 규칙에 맞게 수정해준다. 
+commit이 완료되기 전에 lint-staged로 eslint와 prettier의 규칙에 따라 코드를 수정해주고 lint:styled로 css 스타일링의 순서를 규칙에 맞게 수정해줍니다. 
 
 ```sh
 cd frontend && npx lint-staged && npm run lint:styled
