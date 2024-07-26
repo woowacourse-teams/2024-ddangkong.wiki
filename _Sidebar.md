@@ -7,5 +7,6 @@
 * [[FE] 스타일링 방법 선택 및 이유](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BFE%5D-%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81-%EB%B0%A9%EB%B2%95-%EC%84%A0%ED%83%9D-%EB%B0%8F-%EC%9D%B4%EC%9C%A0)
 * [[FE] 서비스 타겟 환경 및 브라우저 지원 범위 선정](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BFE%5D-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%83%80%EA%B2%9F-%ED%99%98%EA%B2%BD-%EB%B0%8F-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%EC%A7%80%EC%9B%90-%EB%B2%94%EC%9C%84-%EC%84%A0%EC%A0%95)
 * [[FE] 테스트 전략 수립 및 테스트 자동화](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BFE%5D-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5-%EC%88%98%EB%A6%BD-%EB%B0%8F-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99%ED%99%94)
+* [[FE] CI 전략](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BFE%5D-CI-%EC%A0%84%EB%9E%B5)
 
 ### BE
