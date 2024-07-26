@@ -10,7 +10,7 @@
 ## 스크립트
 
 
-### fi-ci-dev.yml
+### fe-ci-dev.yml
 
 github actions 를 활용하여 프론트엔드 CI 작업이 이뤄지며, 미리 버그를 발견할 수 있습니다. vscode 상에선 오류가 안나지만 매번 수동으로 하기 어려운 build 작업을 CI에서 처리하여 오류를 방지하도록 하였습니다.
 
