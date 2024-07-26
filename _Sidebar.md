@@ -11,3 +11,4 @@
 
 ### BE
 - [[BE] develop 브랜치 CI, CD](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BBE%5D-develop-%EB%B8%8C%EB%9E%9C%EC%B9%98-CI,-CD)
+- [[BE] develop 브랜치 AWS architecture](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BBE%5D-develop-%EB%B8%8C%EB%9E%9C%EC%B9%98-AWS-architecture)
