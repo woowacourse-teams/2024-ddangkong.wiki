@@ -2,6 +2,10 @@
 * [[TEAM] 팀 문화](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%F0%9F%A4%9D-%ED%8C%80-%EB%AC%B8%ED%99%94)
 * [[GIT] 브랜치 전략 및 커밋 컨벤션](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BGIT%5D-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5-%EB%B0%8F-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
+### 공통
+- [[공통] develop AWS architecture](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5B%EA%B3%B5%ED%86%B5%5D-develop-AWS-architecture)
+- [[공통] prod AWS architecture]()
+
 ### FE
 * [[FE] 코드 컨벤션](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BFE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 * [[FE] 스타일링 방법 선택 및 이유](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BFE%5D-%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81-%EB%B0%A9%EB%B2%95-%EC%84%A0%ED%83%9D-%EB%B0%8F-%EC%9D%B4%EC%9C%A0)
@@ -10,5 +14,8 @@
 * [[FE] CI 전략](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BFE%5D-CI-%EC%A0%84%EB%9E%B5)
 
 ### BE
-- [[BE] develop 브랜치 CI, CD](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BBE%5D-develop-%EB%B8%8C%EB%9E%9C%EC%B9%98-CI,-CD)
-- [[BE] develop 브랜치 AWS architecture](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BBE%5D-develop-%EB%B8%8C%EB%9E%9C%EC%B9%98-AWS-architecture)
+- [[BE] 코드 컨벤션]()
+- [[BE] 기술 스택]()
+- [[BE] ERD]()
+- [[BE] develop CI, CD](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BBE%5D-develop-CI,-CD)
+- [[BE] prod CI, CD]()
