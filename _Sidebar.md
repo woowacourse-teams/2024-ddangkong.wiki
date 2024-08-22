@@ -5,6 +5,7 @@
 ### 공통
 - [[공통] develop AWS architecture](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5B%EA%B3%B5%ED%86%B5%5D-develop-AWS-architecture)
 - [[공통] prod AWS architecture](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5B%EA%B3%B5%ED%86%B5%5D-prod-AWS-architecture)
+- [[공통] service architecture]()
 
 ### FE
 * [[FE] 코드 컨벤션](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BFE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
