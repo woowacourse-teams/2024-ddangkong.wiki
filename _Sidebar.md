@@ -18,4 +18,4 @@
 - [[BE] 기술 스택]()
 - [[BE] ERD]()
 - [[BE] develop CI, CD](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BBE%5D-develop-CI,-CD)
-- [[BE] prod CI, CD]()
+- [[BE] prod CI, CD](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BBE%5D-prod-CI,-CD)
