@@ -14,7 +14,7 @@
 * [[FE] CI 전략](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BFE%5D-CI-%EC%A0%84%EB%9E%B5)
 
 ### BE
-- [[BE] 코드 컨벤션]()
+- [[BE] 코드 컨벤션](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BBE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [[BE] 기술 스택]()
 - [[BE] ERD]()
 - [[BE] develop CI, CD](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BBE%5D-develop-CI,-CD)
