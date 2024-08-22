@@ -9,5 +9,5 @@
 ![ddangkong-dev-aws-architecture](https://github.com/user-attachments/assets/3af2a76a-2386-4269-afd9-c3c636864e3c)
 
 - S3 bucket 추가 (static 파일 저장)
-- CloudFront 추가 (TLS/SSL 인증서 연결)
+- CloudFront 추가 (TLS/SSL 인증서 연결, CDN)
 - 컨테이너 제거
