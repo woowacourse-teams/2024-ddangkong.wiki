@@ -8,7 +8,7 @@
 <details>
   <summary><h2>v1.1 2024/08/23</h2></summary>
 
-![ddangkong-dev-aws-architecture](https://github.com/user-attachments/assets/3af2a76a-2386-4269-afd9-c3c636864e3c)
+![ddangkong-dev-aws-architecture v1 1](https://github.com/user-attachments/assets/5f82e8bd-e192-4d16-86a1-73f4a75765d0)
 
 - S3 bucket 추가 (static 파일 저장)
 - CloudFront 추가 (TLS/SSL 인증서 연결, CDN)
