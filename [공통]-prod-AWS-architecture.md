@@ -8,7 +8,7 @@
 <details>
   <summary><h2>v1.1 2024/09/26</h2></summary>
 
-![ddangkong-prod-aws-architecture v1 1](https://github.com/user-attachments/assets/f2628b35-2a5e-4ea4-a348-728ddd964890)
+![ddangkong-prod-aws-architecture v1 1](https://github.com/user-attachments/assets/c0357cd4-e99e-4558-b162-a4230509bb95)
 
 - WAS 다중화
 - Database 인스턴스 RDS로 변경 및 read replication 적용
