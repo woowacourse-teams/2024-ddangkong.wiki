@@ -1,12 +1,21 @@
 ## Continuous Integration
 
+<details>
+  <summary><h2>v1.0 2024/07/26</h2></summary>
+
 ![ddangkong-dev-ci](https://github.com/user-attachments/assets/d18d5f9f-9a0c-42d7-ad82-16c762559304)
 
 1. `feature` 브랜치에서 `develop` 브랜치로 Pull Request를 생성한다.
 2. Github Actions에서 해당 이벤트를 trigger하여 work flow를 실행한다.
 3. Gradle에서 test task를 실행한다.
 
+</details>
+
 ## Continuous Deployment
+
+<details>
+  <summary><h2>v1.0 2024/07/26</h2></summary>
+
 ![ddangkong-dev-cd](https://github.com/user-attachments/assets/1260e4a1-2724-4d56-99bf-fe980fea34ba)
 
 1. `feature` 브랜치에서 `develop` 브랜치로 생성된 Pull Request를 머지한다.
@@ -16,3 +25,21 @@
 5. docker hub에 image를 push한다.
 6. self hosted runner에서 image를 pull한다.
 7. API 컨테이너를 생성한 후 실행한다.
+
+</details>
+
+<details>
+  <summary><h2>v1.1 2024/09/26</h2></summary>
+
+![ddangkong-dev-cd](https://github.com/user-attachments/assets/045de7ce-8a98-4fd4-b8c0-b173d7e75c5a)
+
+1. `feature` 브랜치에서 `develop` 브랜치로 생성된 Pull Request를 머지한다.
+2. Github Actions에서 해당 이벤트를 trigger하여 work flow를 실행한다.
+3. Gradle에서 bootJar task를 실행하여 jar 파일을 생성한다.
+4. Github storage에 artifact를 업로드한다.
+5. Self hosted runner에서 artifact를 다운로드한다.
+6. API 서버를 실행한다.
+
+</details>
+
+
