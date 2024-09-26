@@ -3,7 +3,7 @@
 <details>
   <summary><h2>v1.0 2024/07/26</h2></summary>
 
-![ddangkong-dev-ci](https://github.com/user-attachments/assets/d18d5f9f-9a0c-42d7-ad82-16c762559304)
+![ddangkong-dev-ci v1 0](https://github.com/user-attachments/assets/5c7ffaeb-86b8-4599-8d7c-8b7a5db7bac7)
 
 1. `feature` 브랜치에서 `develop` 브랜치로 Pull Request를 생성한다.
 2. Github Actions에서 해당 이벤트를 trigger하여 work flow를 실행한다.
@@ -16,7 +16,7 @@
 <details>
   <summary><h2>v1.0 2024/07/26</h2></summary>
 
-![ddangkong-dev-cd](https://github.com/user-attachments/assets/1260e4a1-2724-4d56-99bf-fe980fea34ba)
+![ddangkong-dev-cd v1 0](https://github.com/user-attachments/assets/23e3618d-f660-43ec-8bcf-a8dbac8ba5df)
 
 1. `feature` 브랜치에서 `develop` 브랜치로 생성된 Pull Request를 머지한다.
 2. Github Actions에서 해당 이벤트를 trigger하여 work flow를 실행한다.
@@ -31,7 +31,7 @@
 <details>
   <summary><h2>v1.1 2024/09/26</h2></summary>
 
-![ddangkong-dev-cd](https://github.com/user-attachments/assets/045de7ce-8a98-4fd4-b8c0-b173d7e75c5a)
+![ddangkong-dev-cd v1 1](https://github.com/user-attachments/assets/045de7ce-8a98-4fd4-b8c0-b173d7e75c5a)
 
 1. `feature` 브랜치에서 `develop` 브랜치로 생성된 Pull Request를 머지한다.
 2. Github Actions에서 해당 이벤트를 trigger하여 work flow를 실행한다.
