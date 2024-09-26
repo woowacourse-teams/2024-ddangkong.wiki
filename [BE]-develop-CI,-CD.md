@@ -31,7 +31,7 @@
 <details>
   <summary><h2>v1.1 2024/09/26</h2></summary>
 
-![ddangkong-dev-cd v1 1](https://github.com/user-attachments/assets/a7370234-0ebd-44e8-ade9-1dfd1df654ad)
+![ddangkong-dev-cd v1 1](https://github.com/user-attachments/assets/a473ee5a-26f6-4cb4-a27a-1b0343353483)
 
 1. `feature` 브랜치에서 `develop` 브랜치로 생성된 Pull Request를 머지한다.
 2. Github Actions에서 해당 이벤트를 trigger하여 work flow를 실행한다.
