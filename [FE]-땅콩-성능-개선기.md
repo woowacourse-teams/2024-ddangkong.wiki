@@ -68,19 +68,27 @@ https://github.com/user-attachments/assets/1e83c94e-b4e7-446c-80e4-d3d8fff5d48e
 
 ### 스피너 개선
 
-| 개선 전 | 개선 후 |
-| :-: | :-: |
-| <video src="https://github.com/user-attachments/assets/aa3a4670-5d02-41fa-8246-808490f4ca9f" /> | <video src="https://github.com/user-attachments/assets/7ab42ba3-860b-46e9-98d9-7fe141aa64f8" /> |
+**개선 전**
+
+https://github.com/user-attachments/assets/aa3a4670-5d02-41fa-8246-808490f4ca9f
+
+**개선 후**
+
+https://github.com/user-attachments/assets/7ab42ba3-860b-46e9-98d9-7fe141aa64f8
 
 ### 매칭 결과 - 매칭된 사람이 아무도 없는 경우
 
-| 개선 전 | 개선 후 |
-| :-: | :-: |
-| <video src="https://github.com/user-attachments/assets/ab46601c-dd40-449b-a673-e60157d1b5aa" /> | <video src="https://github.com/user-attachments/assets/ad1d0310-2da3-43f3-99ba-fba8063d1bb3" /> |
+**개선 전**
+
+https://github.com/user-attachments/assets/ab46601c-dd40-449b-a673-e60157d1b5aa
+
+**개선 후**
+
+https://github.com/user-attachments/assets/ad1d0310-2da3-43f3-99ba-fba8063d1bb3
 
 ### 매칭 결과에서 퍼센트 숫자가 오르면서 발생하는 레이아웃 시프트 개선
 
-| 개선 전 | 개선 후 |
+| 개선 전 | 개선 후|
 | :-: | :-: |
 | <img src="https://github.com/user-attachments/assets/36f6007e-22f0-4812-bf1a-ef51c0bb397e" /> | <img src="https://github.com/user-attachments/assets/64671ff7-d468-4e78-a1ce-dd135466baf9" /> |
 
