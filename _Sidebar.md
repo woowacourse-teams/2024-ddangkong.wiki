@@ -14,6 +14,7 @@
 * [[FE] 테스트 전략 수립](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BFE%5D-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5-%EC%88%98%EB%A6%BD)
 * [[FE] CI 전략](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BFE%5D-CI-%EC%A0%84%EB%9E%B5)
 * [[FE] 성능 개선기](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BFE%5D-%EB%95%85%EC%BD%A9-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0)
+* [[FE] 접근성 개선기](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BFE%5D-%EB%95%85%EC%BD%A9-%EC%A0%91%EA%B7%BC%EC%84%B1-%EA%B0%9C%EC%84%A0%EA%B8%B0)
 
 ### BE
 - [[BE] 코드 컨벤션](https://github.com/woowacourse-teams/2024-ddangkong/wiki/%5BBE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
