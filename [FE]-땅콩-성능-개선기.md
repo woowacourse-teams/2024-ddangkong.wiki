@@ -1,24 +1,32 @@
 # 📈 땅콩 성능 개선기
 
-<h3>❌ 개선 전</h3>
+### ❌ 개선 전
 
 페이지 | Performance | FCP | LCP | TBT | CLS | Speed Index
 -- | -- | -- | -- | -- | -- | --
 메인 화면 | 60 | 1.5s | 4.3s | 1,360ms | 0.011 | 1.9s
-대기 화면 | 66 | 1.5s | 3.6s | 1,230ms | 0.011 | 1.9s
 닉네임 설정 화면 | 70 | 1.5s | 3.3s | 990ms | 0.01 | 1.8s
+대기 화면 | 66 | 1.5s | 3.6s | 1,230ms | 0.011 | 1.9s
 게임 화면 | 67 | 1.5s | 3.4s | 1,170ms | 0.01 | 2.0s
 라운드 결과 화면 | 60 | 1.6s | 4.2s | 1,340ms | 0.011 | 2.3s
 
-<h3>✅ 개선 후</h3>
+### ✅ 개선 후
 
 페이지 | Performance | FCP | LCP | TBT | CLS | Speed Index
 -- | -- | -- | -- | -- | -- | --
-메인 화면 | 78 | 1.7s | 3.7s | 440ms | 0 | 1.7s
-대기 화면 | 65 | 1.7s | 4.5s | 770ms | 0 | 1.7s
-닉네임 설정 화면 | 73 | 1.7s | 3.3s | 740ms | 0 | 2.1s
-게임 화면 | 63 | 1.8s | 5.0s | 700ms | 0 | 1.9s
-라운드 결과 화면 | 67 | 1.7s | 3.9s | 860ms | 0 | 2.1s
+메인 화면 | 88 | 1.7s | 3.6s | 170ms | 0 | 1.7s
+닉네임 설정 화면 | 91 | 1.7s | 2.9s | 210ms | 0 | 1.7s
+대기 화면 | 80 | 1.7s | 4.5s | 210ms | 0 | 1.7s
+게임 화면 | 85 | 2.2s | 3.7s | 170ms | 0 | 2.2s
+라운드 결과 화면 | 88 | 2.0s | 3.3s | 190ms | 0.002 | 2.0s
+
+### 🔍 개선 후 production 환경 lighthouse 측정 결과 
+| 메인 화면 | 닉네임 설정 화면 | 대기 화면 | 게임 화면 | 라운드 결과 화면 |
+| :-: | :-: | :-: | :-: | :-: |
+| <img src="https://github.com/user-attachments/assets/2025b5ca-c207-4451-bb7b-c053fe926d04" /> | <img src="https://github.com/user-attachments/assets/09d34cce-7377-4919-8002-38f70e060caa" /> | <img src="https://github.com/user-attachments/assets/f9ecc608-db46-4342-b0d6-488d11a9c277" /> | <img src="https://github.com/user-attachments/assets/9ac2b07f-cdeb-4235-850d-71443c19bc1c" /> | <img src="https://github.com/user-attachments/assets/4274c6c7-ae4c-42f1-886a-b0626c4a7354" /> |
+
+
+
 
 
 # 목표했던 타겟 환경에서의 동작 확인
