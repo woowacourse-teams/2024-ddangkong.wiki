@@ -104,8 +104,7 @@ https://github.com/user-attachments/assets/ad1d0310-2da3-43f3-99ba-fba8063d1bb3
 
 - 이미지의 확장자를 바꾸는 것 만으로도 데이터의 크기를 절반 이상 낮출 수 있었다.
 - 개선 작업 이후에 Lighthouse 지표 중 TBT에서 가장 큰 개선을 보였다.
-- font를 CDN 서버에서 불러올 때 preload 옵션을 추가해 네트워크가 느린 환경에서 UI 상에서 폰트가 변경되는 현상을 없애 사용자 편의성을 높였다.
-- 서비스의 규모 자체가 크지 않았기 때문에 성능 향상에서 큰 효과를 보지는 못했다.
-- 잦은 refaint, reflow는 frame을 느리게 하기 때문에 CSS의 속성을 사용하여 refaint, reflow를 줄이면 성능 향상에 도움이 된다.
-- 애니메이션이 있는 기능들은 layout shift가 발생할 가능성이 높다.
+- font를 CDN 서버에서 불러올 때 preload 옵션을 추가해 네트워크가 느린 환경에서 FOUT 현상을 없애 UX를 개선하였다.
+- 잦은 reflow, repaint는 frame drop을 발생시켜 성능 문제를 일으키기 때문에, transform을 사용하여 합성 단계만 거치도록 개선하였다.
+- 애니메이션을 구현할 때는 layout shift 발생을 유의해야 한다.
 
