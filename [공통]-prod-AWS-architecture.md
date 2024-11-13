@@ -18,3 +18,15 @@
 - ALB에 Amazon Certificate Manager 적용
 
 </details>
+
+<details>
+  <summary><h2>v1.2 2024/10/25</h2></summary>
+
+![ddangkong-prod-aws-architecture v1 2](https://github.com/user-attachments/assets/9c354071-cf82-47e3-9cdf-7ef6b6101c30)
+
+- CloudWatch에서 Grafana, Prometheus, Loki로 모니터링 변경
+
+</details>
+
+
+
